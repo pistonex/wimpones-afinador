@@ -1,5 +1,7 @@
 *
+!/src
 !/src/**
+!/assets
 !/assets/**
 !/app.json
 !/App.tsx
