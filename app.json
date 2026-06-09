@@ -1,0 +1,49 @@
+{
+  "expo": {
+    "name": "Wimpones Afinador",
+    "slug": "wimpones-afinador",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/logo.png",
+    "userInterfaceStyle": "dark",
+    "backgroundColor": "#0A0A0A",
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.wimpones.afinador",
+      "infoPlist": {
+        "NSMicrophoneUsageDescription": "Wimpones Afinador necesita acceso al micrófono para detectar el tono de tu instrumento."
+      }
+    },
+    "android": {
+      "package": "com.wimpones.afinador",
+      "adaptiveIcon": {
+        "backgroundColor": "#0A0A0A",
+        "foregroundImage": "./assets/logo.png"
+      },
+      "permissions": [
+        "RECORD_AUDIO",
+        "android.permission.RECORD_AUDIO",
+        "android.permission.MODIFY_AUDIO_SETTINGS",
+        "android.permission.FOREGROUND_SERVICE",
+        "android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK"
+      ]
+    },
+    "web": {
+      "favicon": "./assets/logo.png"
+    },
+    "plugins": [
+      [
+        "expo-audio",
+        {
+          "microphonePermission": "Wimpones Afinador necesita acceso al micrófono para detectar el tono de tu instrumento.",
+          "recordAudioAndroid": true
+        }
+      ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "1b45c62a-fc5b-4590-adca-0072d101fdc3"
+      }
+    }
+  }
+}

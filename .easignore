@@ -1,0 +1,9 @@
+*
+!/src/**
+!/assets/**
+!/app.json
+!/App.tsx
+!/index.ts
+!/package.json
+!/package-lock.json
+!/tsconfig.json
