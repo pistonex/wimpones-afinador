@@ -4,9 +4,8 @@
     "slug": "wimpones-afinador",
     "version": "1.0.0",
     "orientation": "portrait",
-    "icon": "./assets/logo.png",
+    "icon": "./assets/icon.png",
     "userInterfaceStyle": "dark",
-    "backgroundColor": "#0A0A0A",
     "ios": {
       "supportsTablet": false,
       "bundleIdentifier": "com.wimpones.afinador",
@@ -18,15 +17,9 @@
       "package": "com.wimpones.afinador",
       "adaptiveIcon": {
         "backgroundColor": "#0A0A0A",
-        "foregroundImage": "./assets/logo.png"
+        "foregroundImage": "./assets/icon.png"
       },
-      "permissions": [
-        "RECORD_AUDIO",
-        "android.permission.RECORD_AUDIO",
-        "android.permission.MODIFY_AUDIO_SETTINGS",
-        "android.permission.FOREGROUND_SERVICE",
-        "android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK"
-      ]
+      "permissions": ["RECORD_AUDIO"]
     },
     "web": {
       "favicon": "./assets/logo.png"
