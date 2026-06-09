@@ -1,4 +1,6 @@
 *
+!.gitignore
+!.easignore
 !/src
 !/src/**
 !/assets
@@ -9,3 +11,4 @@
 !/package.json
 !/package-lock.json
 !/tsconfig.json
+!/eas.json

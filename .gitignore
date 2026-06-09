@@ -1,5 +1,13 @@
 # Learn more https://docs.github.com/en/get-started/getting-started-with-git/ignoring-files
 
+# system / agent files
+.agents/
+.claude/
+AGENTS.md
+CLAUDE.md
+skills-lock.json
+LICENSE
+
 # dependencies
 node_modules/
 
